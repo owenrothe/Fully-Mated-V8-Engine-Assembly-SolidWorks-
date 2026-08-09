@@ -1,5 +1,5 @@
 # Fully-Mated-V8-Engine-Assembly-SolidWorks-
-Complex Assembly & Mating: Modeled and assembled a multi-part V8 engine featuring a fully constrained rotating assembly (crankshaft, connecting rods, pistons, overhead camshafts, and valves).
+Modeled and assembled a 40+ component V8 engine in SolidWorks, including the crankshaft, camshafts, connecting rods, pistons, valves, cylinder heads, and intake/exhaust manifolds; applied mate constraints and fit/clearance checks, then validated synchronized piston motion and valvetrain timing using SolidWorks Motion Study.
 [Owen_Rothe_CAD_Portfolio.pdf](https://github.com/user-attachments/files/30725483/Owen_Rothe_CAD_Portfolio.pdf)
 
 
